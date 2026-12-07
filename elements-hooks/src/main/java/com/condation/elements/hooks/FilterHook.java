@@ -21,6 +21,7 @@ package com.condation.elements.hooks;
  */
 
 
+
 import com.condation.elements.hooks.api.FilterFunction;
 
 /**

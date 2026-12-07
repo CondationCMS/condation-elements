@@ -22,6 +22,7 @@ package com.condation.elements.hooks.api;
 
 
 
+
 /** Hook names for registering content type definitions. */
 public final class ContentTypeHooks {
 
