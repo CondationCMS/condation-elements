@@ -20,8 +20,9 @@
     <modules>
         <module>elements-annotations</module>
         <module>elements-hooks</module>
+        <module>elements-injector</module>
     </modules>
-    <inceptionYear>2023</inceptionYear>
+    <inceptionYear>2026</inceptionYear>
     <organization>
         <name>CondationElements</name>
     </organization>
