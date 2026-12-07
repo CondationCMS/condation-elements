@@ -2,9 +2,9 @@ package com.condation.elements.annotations;
 
 /*-
  * #%L
- * CMS Api
+ * Elements Annotations
  * %%
- * Copyright (C) 2023 - 2026 CondationCMS
+ * Copyright (C) 2026 CondationElements
  * %%
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -19,6 +19,7 @@ package com.condation.elements.annotations;
  * limitations under the License.
  * #L%
  */
+
 import java.lang.annotation.Annotation;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;

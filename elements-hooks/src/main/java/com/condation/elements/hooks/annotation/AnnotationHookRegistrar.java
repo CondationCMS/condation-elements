@@ -1,11 +1,10 @@
 package com.condation.elements.hooks.annotation;
 
-
 /*-
  * #%L
- * CMS Api
+ * Elements HookSystem
  * %%
- * Copyright (C) 2023 - 2026 CondationCMS
+ * Copyright (C) 2026 CondationElements
  * %%
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -20,6 +19,8 @@ package com.condation.elements.hooks.annotation;
  * limitations under the License.
  * #L%
  */
+
+
 
 import com.condation.elements.hooks.api.annotations.Action;
 import com.condation.elements.hooks.api.annotations.Filter;
