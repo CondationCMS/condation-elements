@@ -23,6 +23,7 @@
         <module>elements-injector</module>
         <module>elements-events</module>
         <module>elements-logging</module>
+        <module>elements-cache</module>
         <module>elements-bom</module>
     </modules>
     <inceptionYear>2026</inceptionYear>
