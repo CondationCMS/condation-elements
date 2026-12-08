@@ -6,42 +6,21 @@
     <parent>
         <groupId>com.condation.elements</groupId>
         <artifactId>elements-parent</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
     </parent>
     <artifactId>elements-cache</artifactId>
-    <packaging>jar</packaging>
+    <packaging>pom</packaging>
     <name>Elements Cache</name>
     <description>
         Condation Elements Cache abstraction
     </description>
 
-    <dependencies>
-         <dependency>
-            <groupId>com.github.ben-manes.caffeine</groupId>
-            <artifactId>caffeine</artifactId>
-            <version>3.3.1</version>
-        </dependency>
+    <properties>
+        <license.projectName>Elements Cache</license.projectName>
+    </properties>
 
-        <dependency>
-            <groupId>com.condation.elements</groupId>
-            <artifactId>elements-logging</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>com.google.guava</groupId>
-            <artifactId>guava</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>com.google.code.gson</groupId>
-            <artifactId>gson</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-            <scope>provided</scope>
-        </dependency>
-        <dependency>
-            <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-api</artifactId>
-        </dependency>
-    </dependencies>
+    <modules>
+        <module>elements-cache-api</module>
+        <module>elements-cache-impl</module>
+    </modules>
 </project>

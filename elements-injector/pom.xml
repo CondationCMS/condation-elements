@@ -6,28 +6,21 @@
     <parent>
         <groupId>com.condation.elements</groupId>
         <artifactId>elements-parent</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
     </parent>
     <artifactId>elements-injector</artifactId>
-    <packaging>jar</packaging>
+    <packaging>pom</packaging>
     <name>Elements Injector</name>
     <description>
         Condation Elements very simple DI
     </description>
 
-    <dependencies>
-        <dependency>
-            <groupId>com.google.guava</groupId>
-            <artifactId>guava</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-            <scope>provided</scope>
-        </dependency>
-        <dependency>
-            <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-api</artifactId>
-        </dependency>
-    </dependencies>
+    <properties>
+        <license.projectName>Elements Injector</license.projectName>
+    </properties>
+
+    <modules>
+        <module>elements-injector-api</module>
+        <module>elements-injector-impl</module>
+    </modules>
 </project>
