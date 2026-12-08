@@ -11,6 +11,9 @@
     <artifactId>elements-hooks</artifactId>
     <packaging>jar</packaging>
     <name>Elements HookSystem</name>
+    <description>
+        Condation Elements HookSystem
+    </description>
 
     <dependencies>
         <dependency>

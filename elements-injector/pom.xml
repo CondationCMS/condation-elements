@@ -11,6 +11,9 @@
     <artifactId>elements-injector</artifactId>
     <packaging>jar</packaging>
     <name>Elements Injector</name>
+    <description>
+        Condation Elements very simple DI
+    </description>
 
     <dependencies>
         <dependency>

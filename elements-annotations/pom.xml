@@ -11,6 +11,10 @@
     <artifactId>elements-annotations</artifactId>
     <packaging>jar</packaging>
     <name>Elements Annotations</name>
+    
+    <description>
+        Helper to work with annotations.
+    </description>
 
     <dependencies>
         <dependency>

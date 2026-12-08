@@ -11,6 +11,9 @@
     <artifactId>elements-cache</artifactId>
     <packaging>jar</packaging>
     <name>Elements Cache</name>
+    <description>
+        Condation Elements Cache abstraction
+    </description>
 
     <dependencies>
          <dependency>

@@ -11,6 +11,9 @@
     <artifactId>elements-events</artifactId>
     <packaging>jar</packaging>
     <name>Elements Events</name>
+    <description>
+        Condation Elements Events
+    </description>
 
     <dependencies>
         <dependency>

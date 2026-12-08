@@ -11,6 +11,10 @@
     <artifactId>elements-logging</artifactId>
     <packaging>jar</packaging>
     <name>Elements Logging</name>
+    
+    <description>
+        Condation Elements logging helpers
+    </description>
 
     <dependencies>
         <dependency>
